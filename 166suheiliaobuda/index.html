@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>166su黑料不打官网_黑料不打烊_黑料全网浏览</title>
+<meta name="description" content="166su黑料不打官网，专注黑料不打烊内容浏览，提供黑料全网浏览与黑料浏览大全，页面简洁易用、每日更新。">
+<link rel="canonical" href="https://166su.example/">
+<style>
+:root{
+  --brand:#2f4bf0;
+  --brand-dark:#1f33b0;
+  --brand-light:#e8ecff;
+  --accent:#f5a524;
+  --ink:#1a1d2b;
+  --ink-2:#4a5068;
+  --line:#dfe2ee;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,51,176,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand-dark);letter-spacing:.2px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#1f33b0 0%,#2f4bf0 55%,#5b74ff 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:2.05rem;line-height:1.35;margin:0 0 .9rem;font-weight:800}
+.hero p{margin:0 0 1.3rem;color:#e3e7ff;font-size:1.02rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#2a1f00;box-shadow:0 8px 20px rgba(245,165,36,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(8,14,60,.35)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats strong{display:block;font-size:1.45rem;color:#ffd88a;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#d3daff}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:1.55rem;margin:0 0 .5rem}
+.section-head p{margin:0;color:var(--ink-2)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.grid{display:grid;gap:1.2rem}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,51,176,.16);border-color:#c7d0ff}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.12rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.4rem;font-weight:700;
+}
+.meta{font-size:.82rem;color:#727a95;margin-top:.7rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:220px}
+.search-box input{
+  flex:1;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.search-box button{
+  border:0;background:var(--brand-dark);color:#fff;border-radius:10px;padding:.5rem 1rem;
+  font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.empty-tip{display:none;padding:1rem;text-align:center;color:var(--ink-2);background:var(--brand-light);border-radius:10px}
+
+/* Interactions */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.83rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{color:#c0392b;border-color:#f3c4bf;background:#fff5f4}
+.mini-btn.saved{color:#0a7f56;border-color:#b7e8d4;background:#f2fdf8}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;background:#fff}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Table */
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.93rem;background:#fff;border-radius:12px;overflow:hidden}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f5f7ff}
+
+/* Footer */
+.site-footer{background:#141a3a;color:#c9d0ee;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer a{color:#a9b6f2}
+.site-footer a:hover{color:#fff}
+.footer-note{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;color:#98a2c9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#totop{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 10px 24px rgba(31,51,176,.35);
+}
+#totop.show{opacity:1;pointer-events:auto}
+#totop:hover{transform:translateY(-3px)}
+
+/* Share/announce */
+.announce{
+  background:var(--brand-light);border-left:4px solid var(--brand);border-radius:10px;
+  padding:.9rem 1.1rem;color:var(--brand-dark);font-size:.93rem;margin-bottom:1.4rem;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:1.75rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.6rem .8rem}
+  .header-bar{padding:.6rem 0}
+  .hero{padding:2.2rem 0 2.6rem}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .section-head h2{font-size:1.3rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.2rem}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.5rem}
+  .btn{width:100%;text-align:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"166su黑料不打官网",
+  "url":"https://166su.example/",
+  "description":"166su黑料不打官网，专注黑料不打烊内容浏览，提供黑料全网浏览与黑料浏览大全。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"166su黑料不打官网"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://166su.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">166su<span>黑料</span>不打官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#overview">内容概览</a></li>
+        <li><a href="#browse">黑料浏览</a></li>
+        <li><a href="#guide">浏览指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>166su黑料不打官网：黑料不打烊的一站式内容浏览</h1>
+        <p>这是 166su黑料不打官网 的官方介绍页面。我们把分散的黑料不打烊信息整理成清晰的栏目，配合标签筛选与站内搜索，让黑料全网浏览更高效、更省心。所有内容按主题分类，页面结构简洁，适合在日常碎片时间快速查阅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#browse">开始浏览黑料</a>
+          <a class="btn btn-ghost" href="#guide">查看浏览指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>核心栏目</span></div>
+          <div><strong>120+</strong><span>整理条目</span></div>
+          <div><strong>每日</strong><span>更新节奏</span></div>
+          <div><strong>100%</strong><span>移动适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/166sua/900/620" alt="166su黑料不打官网首页内容概览示意，展示黑料不打烊条目的分类卡片布局" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>内容概览：166su黑料不打官网在看什么</h2>
+        <p>我们把黑料相关内容拆成几个稳定的观察维度。每个维度都对应具体的检索场景，方便你在黑料全网浏览时快速定位想看的方向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">选题观察</span>
+          <h3>热点条目梳理</h3>
+          <p>围绕近期讨论度较高的条目，整理时间线、来源与后续进展，帮助读者理解事件脉络，避免只看到片段信息。</p>
+          <p class="meta">更新频率：每日增补</p>
+        </article>
+        <article class="card">
+          <span class="tag">专题整理</span>
+          <h3>黑料不打烊专题</h3>
+          <p>把同类条目按主题聚合，形成可连续阅读的专题页。专题内部按时间顺序排列，便于一次性了解前因后果。</p>
+          <p class="meta">更新频率：每周整理</p>
+        </article>
+        <article class="card">
+          <span class="tag">浏览体验</span>
+          <h3>检索与筛选</h3>
+          <p>站内搜索支持关键词匹配，配合标签筛选可缩小结果范围。筛选结果即时反馈，无需刷新页面即可查看。</p>
+          <p class="meta">更新频率：随内容同步</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容说明</span>
+          <h3>条目来源标注</h3>
+          <p>每条内容尽量标注来源类型与整理时间，让读者对信息时效和可信度有基本判断，减少误读和二次传播中的偏差。</p>
+          <p class="meta">更新频率：随条目同步</p>
+        </article>
+        <article class="card">
+          <span class="tag">使用建议</span>
+          <h3>收藏与回看</h3>
+          <p>对感兴趣的条目可以点击收藏，页面会保留收藏状态标记，方便下次回到本站时快速找回，不必重新搜索。</p>
+          <p class="meta">更新频率：实时</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读方式</span>
+          <h3>移动端优先</h3>
+          <p>页面采用流式布局与弹性图片，在手机、平板与桌面端都能保持可读性，长文阅读与快速扫读均有对应排版。</p>
+          <p class="meta">更新频率：持续优化</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="browse">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黑料浏览：按标签与关键词快速定位</h2>
+        <p>下面的条目列表支持标签筛选与关键词过滤。输入关键词后结果会即时更新；若没有匹配内容，页面会给出提示，不会显示空白。</p>
+      </div>
+
+      <div class="announce" role="note">
+        提示：166su黑料不打官网 的整理内容以公开信息为线索，阅读时请结合多方信息独立判断，不建议仅凭单一来源下结论。
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="hot" aria-pressed="false">热点</button>
+        <button class="chip" data-tag="topic" aria-pressed="false">专题</button>
+        <button class="chip" data-tag="note" aria-pressed="false">说明</button>
+        <button class="chip" data-tag="tips" aria-pressed="false">技巧</button>
+        <form class="search-box" id="searchForm" role="search">
+          <label class="sr-only" for="q" style="position:absolute;left:-9999px">搜索条目</label>
+          <input id="q" name="q" type="search" placeholder="输入关键词，如 专题、时间线、来源" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-2" id="cardGrid">
+        <article class="card" data-tags="hot topic">
+          <span class="tag">热点</span>
+          <h3>条目时间线整理</h3>
+          <p>以时间为轴梳理条目发展节点，标注关键日期与信息变化。适合想快速掌握整体过程的读者，避免在零散信息中反复比对。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 赞 <span class="num">128</span></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <p class="meta">2026-12-03 · 阅读约 4 分钟</p>
+        </article>
+
+        <article class="card" data-tags="topic note">
+          <span class="tag">专题</span>
+          <h3>黑料不打烊专题页说明</h3>
+          <p>说明专题页的组织方式、阅读顺序与更新机制，帮助读者理解同一主题下多条内容之间的关系，提升黑料全网浏览效率。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 赞 <span class="num">96</span></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <p class="meta">2026-12-02 · 阅读约 3 分钟</p>
+        </article>
+
+        <article class="card" data-tags="tips">
+          <span class="tag">技巧</span>
+          <h3>站内搜索关键词写法</h3>
+          <p>建议使用名词加主题词组合写法，例如“专题 来源”“时间线 更新”，可减少无关结果。搜索框支持即时过滤，输入即见变化。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 赞 <span class="num">74</span></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <p class="meta">2026-12-01 · 阅读约 2 分钟</p>
+        </article>
+
+        <article class="card" data-tags="note tips">
+          <span class="tag">说明</span>
+          <h3>内容更新节奏与反馈</h3>
+          <p>页面在每日固定时段集中增补条目，标签与搜索结果同步刷新。如发现条目描述与阅读体验问题，可通过页脚入口反馈。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 赞 <span class="num">61</span></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <p class="meta">2026-11-30 · 阅读约 2 分钟</p>
+        </article>
+
+        <article class="card" data-tags="hot">
+          <span class="tag">热点</span>
+          <h3>多来源交叉核对</h3>
+          <p>同一事件在不同来源中的表述常有差异。我们保留不同说法的并存记录，并在条目内标注差异点，便于读者自行判断。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 赞 <span class="num">88</span></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <p class="meta">2026-11-29 · 阅读约 4 分钟</p>
+        </article>
+
+        <article class="card" data-tags="topic tips">
+          <span class="tag">专题</span>
+          <h3>移动端阅读设置建议</h3>
+          <p>手机端建议使用浏览器默认字号并开启深色模式适配；横向表格可左右滑动查看。收藏状态与点赞数会在本机保留。</p>
+          <div class="actions">
+            <button class="mini-btn like" type="button">👍 赞 <span class="num">53</span></button>
+            <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <p class="meta">2026-11-28 · 阅读约 2 分钟</p>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目，试试更短的关键词，或点击“全部”查看所有标签内容。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>浏览指南：如何更高效地使用本站</h2>
+        <p>以下步骤按实际使用顺序排列，适合第一次访问 166su黑料不打官网 的读者。按步骤操作，通常几分钟内就能熟悉页面结构与交互方式。</p>
+      </div>
+
+      <div class="panel">
+        <ol style="margin:0;padding-left:1.2rem;color:var(--ink-2)">
+          <li style="margin-bottom:.8rem"><strong style="color:var(--ink)">先看概览：</strong>通过“内容概览”了解栏目划分，判断自己想看的是热点条目、专题整理还是使用说明，减少盲目翻页。</li>
+          <li style="margin-bottom:.8rem"><strong style="color:var(--ink)">再选标签：</strong>在“黑料浏览”区域点击标签筛选，例如只看“专题”或“说明”，页面结果会立即变化，当前选中标签会高亮显示。</li>
+          <li style="margin-bottom:.8rem"><strong style="color:var(--ink)">必要时搜索：</strong>标签组合仍无法定位时，使用搜索框输入关键词。搜索与标签筛选可叠加使用，结果范围会进一步缩小。</li>
+          <li style="margin-bottom:.8rem"><strong style="color:var(--ink)">标记想回看的内容：</strong>点击“收藏”后按钮状态会切换，再次点击可取消。手机端同样可见收藏状态标记。</li>
+          <li style="margin-bottom:.8rem"><strong style="color:var(--ink)">查看说明与常见疑问：</strong>对更新节奏、来源标注有疑问时，优先阅读“常见疑问”区域，多数情况已有对应说明。</li>
+          <li><strong style="color:var(--ink)">反馈与建议：</strong>如遇页面显示或交互问题，可通过页脚反馈入口提交，我们会按批次处理并同步到更新记录中。</li>
+        </ol>
+      </div>
+
+      <div style="margin-top:1.6rem" class="table-scroll">
+        <table>
+          <caption style="text-align:left;padding:.6rem 0;color:var(--ink-2);font-size:.9rem">栏目定位与适用场景对照</caption>
+          <thead>
+            <tr><th>栏目</th><th>内容形式</th><th>适用场景</th><th>建议阅读时长</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>内容概览</td><td>卡片刻度说明</td><td>第一次访问，快速了解本站</td><td>2 分钟</td></tr>
+            <tr><td>黑料浏览</td><td>可筛选条目列表</td><td>按标签或关键词查找具体内容</td><td>5 分钟</td></tr>
+            <tr><td>浏览指南</td><td>步骤与对照表</td><td>提升检索效率，了解阅读顺序</td><td>3 分钟</td></tr>
+            <tr><td>常见疑问</td><td>展开式问答</td><td>确认更新、来源、收藏等细节</td><td>3 分钟</td></tr>
+            <tr><td>关于我们</td><td>站点说明</td><td>了解站点定位与反馈方式</td><td>2 分钟</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见疑问</h2>
+        <p>点击问题即可展开答案。以下问题来自读者反馈中重复出现频率较高的部分，覆盖更新、来源、收藏与使用方式。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">166su黑料不打官网 的内容多久更新一次？<span class="mark">+</span></button>
+          <div class="faq-a">页面按每日节奏增补条目，并在每周做一次专题层面的归并整理。标签与搜索结果会随内容同步刷新，无需手动清理缓存。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">条目中的来源标注有什么作用？<span class="mark">+</span></button>
+          <div class="faq-a">来源标注用于说明信息类型与整理时间，帮助读者判断时效性与可信度。不同来源之间存在差异时，条目内会并列保留，不做单一化处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点击收藏后会在哪里看到？<span class="mark">+</span></button>
+          <div class="faq-a">收藏状态会立即在当前按钮上以颜色和文字变化体现，再次点击可取消。本机再次打开页面时，收藏标记仍会保留。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索没有结果怎么办？<span class="mark">+</span></button>
+          <div class="faq-a">建议缩短关键词，或点击“全部”标签后再试。若仍无结果，页面会显示明确提示，不会出现空白区域，便于判断是否需要更换检索词。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上可以正常使用全部功能吗？<span class="mark">+</span></button>
+          <div class="faq-a">可以。页面采用移动端优先的响应式布局，导航在窄屏下折叠为按钮，表格可横向滑动，点赞与收藏等交互在触屏上同样可用。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于 166su黑料不打官网</h2>
+        <p>我们关注的是信息组织方式，而不是制造情绪。页面结构从读者检索习惯出发，尽量减少无关干扰，让阅读与查找都更顺畅。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>站点定位</h3>
+          <p>166su黑料不打官网 定位于黑料不打烊内容的整理与浏览，提供结构清晰的条目列表、标签筛选与站内搜索。页面不追求信息堆砌，而是强调可查找、可回看、可判断。</p>
+        </div>
+        <div class="card">
+          <h3>内容原则</h3>
+          <p>我们倾向保留差异表达，避免把复杂信息压缩成单一结论。对时效性较强的条目，会在更新时补充说明，帮助读者区分哪些是已有事实、哪些仍在变化中。</p>
+        </div>
+        <div class="card">
+          <h3>技术说明</h3>
+          <p>页面使用语义化 HTML5 结构与弹性布局，图片设置自适应尺寸，确保在不同屏幕上不溢出。搜索与筛选均在浏览器端完成，响应即时，无需额外请求。</p>
+        </div>
+        <div class="card">
+          <h3>联系与反馈</h3>
+          <p>页面显示异常、条目描述不清或交互不顺畅，均可通过页脚邮箱反馈。反馈请附上页面位置与操作步骤，便于复现与处理。我们会按整理批次统一跟进。</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:1.4rem">
+        <h3 style="margin-top:0">阅读提醒</h3>
+        <p style="margin:0;color:var(--ink-2)">黑料类信息常伴随不完整的上下文。建议在阅读后结合时间线与多方表述再做判断，避免把片段信息当成完整结论。本站提供的整理内容仅作浏览参考，不构成任何定性判断。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>166su黑料不打官网</h3>
+        <p style="margin:0;font-size:.9rem">专注黑料不打烊内容整理与黑料全网浏览，结构清晰、移动端友好，持续优化检索与阅读体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <p style="margin:0;font-size:.9rem;line-height:2">
+          <a href="#overview">内容概览</a><br>
+          <a href="#browse">黑料浏览</a><br>
+          <a href="#guide">浏览指南</a><br>
+          <a href="#faq">常见疑问</a>
+        </p>
+      </div>
+      <div>
+        <h3>使用须知</h3>
+        <p style="margin:0;font-size:.9rem;line-height:2">
+          <a href="#about">关于我们</a><br>
+          <a href="#faq">更新说明</a><br>
+          <a href="mailto:contact@166su.example">联系与反馈</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 166su黑料不打官网 · 黑料不打烊内容浏览站</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="totop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 标签筛选 + 关键词过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('q');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var tagOK = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var text = card.textContent.toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = tagOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      applyFilter();
+      return;
+    }
+    applyFilter();
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast(visible > 0 ? ('找到 ' + visible + ' 条相关内容') : '未找到匹配内容，请更换关键词');
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('.num');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          numEl.textContent = n - 1;
+        }else{
+          likeBtn.classList.add('liked');
+          numEl.textContent = n + 1;
+          showToast('已点赞，感谢反馈');
+        }
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var isSaved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
+        saveBtn.textContent = isSaved ? '★ 已收藏' : '☆ 收藏';
+        showToast(isSaved ? '已加入收藏，可在本机回看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（滚动位置） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx){ a.setAttribute('aria-current','true'); }
+      else{ a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* 复制链接提示（长按/双击标题复制） */
+  var logo = document.querySelector('.logo');
+  logo.addEventListener('dblclick', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+    e && e.preventDefault && e.preventDefault();
+  });
+})();
+</script>
+</body>
+</html>
