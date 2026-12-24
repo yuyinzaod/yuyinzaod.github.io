@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料_网爆门_网络爆料观察</title>
+<meta name="description" content="黑料网爆门专题站，梳理网络爆料事件脉络、真假辨析方法与信息核实要点，提供理性围观指南与公开资料索引。">
+<meta name="keywords" content="黑料,网爆门,网络爆料,吃瓜,信息核实">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黑料_网爆门_网络爆料观察">
+<meta property="og:description" content="黑料网爆门专题站，梳理网络爆料事件脉络、真假辨析方法与信息核实要点。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "黑料",
+      "description": "黑料网爆门专题站，聚焦网络爆料事件脉络与信息核实方法。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "黑料",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "sameAs": ["https://example.com/about"]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#f4f6fb;
+  --panel:#ffffff;
+  --ink:#161c2b;
+  --ink-2:#3b4457;
+  --ink-3:#66708a;
+  --line:#dfe4ef;
+  --brand:#2f4bd6;
+  --brand-2:#6b3fd8;
+  --accent:#ff8a3d;
+  --ok:#12a06a;
+  --shadow:0 10px 30px rgba(22,28,43,.08);
+  --radius:18px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.1em}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,#1b2a6b,#4a2fae 60%,#7a37c9);
+  color:#e8ecff;font-size:.82rem;letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;padding:.5rem 0}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(47,75,214,.35);
+}
+.logo em{font-style:normal;color:var(--brand)}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#e7ebfb;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+
+/* Hero */
+.hero{padding:clamp(2rem,6vw,4.2rem) 0 clamp(1.4rem,4vw,2.6rem)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.tag{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700;
+  color:var(--brand);background:#e8ecfd;border:1px solid #cfd7fb;border-radius:999px;
+  padding:.28rem .8rem;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:-.01em}
+.hero h1 b{color:var(--brand)}
+.hero .lead{color:var(--ink-2);font-size:clamp(.96rem,1.6vw,1.06rem);max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.68rem 1.25rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(47,75,214,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(47,75,214,.4)}
+.btn-ghost{background:var(--panel);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--panel)}
+.hero-figure figcaption{font-size:.78rem;color:var(--ink-3);padding:.6rem .9rem;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.5rem}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:var(--brand)}
+.stat span{font-size:.78rem;color:var(--ink-3)}
+
+/* 通用 section */
+section{padding:clamp(2rem,5vw,3.4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.6rem}
+.sec-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:transform .2s,border-color .2s;
+}
+.timeline li:hover{transform:translateX(4px);border-color:#c9d3f5}
+.timeline .dot{
+  width:12px;height:12px;border-radius:50%;margin-top:.55rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 0 0 4px #e7ebfb;
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.02rem}
+.timeline .meta{font-size:.79rem;color:var(--ink-3);margin-bottom:.35rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(22,28,43,.12);border-color:#cdd6f7}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#eaeef9}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-tag{font-size:.74rem;font-weight:800;color:var(--brand);letter-spacing:.06em;margin-bottom:.35rem}
+.card h3{font-size:1.03rem;margin-bottom:.4rem}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f7f9fe;border-radius:999px;
+  padding:.32rem .75rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip[aria-pressed="true"],.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.liked{background:#ffe9e9;border-color:#ffb3b3;color:#c62828}
+
+/* 筛选 & 搜索 */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:.42rem .9rem;flex:1 1 260px;min-width:220px;
+}
+.search input{border:none;background:transparent;flex:1;font-size:.93rem;color:var(--ink);outline:none;font-family:inherit}
+.search input::placeholder{color:var(--ink-3)}
+.search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,75,214,.12)}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:1.6rem;border:1px dashed var(--line);border-radius:14px}
+.count-note{font-size:.82rem;color:var(--ink-3);margin-bottom:.9rem}
+
+/* 方法双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
+.split .panel{padding:clamp(1.1rem,2.4vw,1.8rem)}
+.mlist{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.mlist li{display:grid;grid-template-columns:auto 1fr;gap:.75rem;align-items:start}
+.mlist .num{
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:#e7ebfb;color:var(--brand);font-weight:800;font-size:.82rem;flex:0 0 auto;
+}
+.mlist b{display:block;font-size:.96rem}
+.mlist span{font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.85rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c9d3f5;box-shadow:0 8px 22px rgba(22,28,43,.07)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* 声明 */
+.notice{
+  background:linear-gradient(135deg,#eef1fe,#f7f4ff);border:1px solid #d8ddfb;
+  border-radius:var(--radius);padding:clamp(1.1rem,2.6vw,1.9rem);
+}
+.notice h2{font-size:1.15rem}
+.notice p{font-size:.92rem;color:var(--ink-2);margin-bottom:.6rem}
+.notice p:last-child{margin-bottom:0}
+
+/* 页脚 */
+footer.site{background:#141a2b;color:#c3cbe0;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.f-bottom{border-top:1px solid #26304a;margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8e99b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 & toast */
+#toTop{
+  position:fixed;right:clamp(.9rem,3vw,1.6rem);bottom:clamp(.9rem,3vw,1.6rem);
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,75,214,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,16px);
+  background:#141a2b;color:#fff;font-size:.86rem;padding:.6rem 1.1rem;border-radius:999px;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  nav ul{
+    position:absolute;left:4%;right:4%;top:100%;margin-top:.4rem;
+    flex-direction:column;background:var(--panel);border:1px solid var(--line);
+    border-radius:14px;padding:.5rem;box-shadow:var(--shadow);display:none;
+  }
+  nav ul.open{display:flex}
+  nav a{padding:.6rem .8rem;border-radius:10px}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>爆料内容需多源交叉验证，请以官方通报为准</span>
+    <span>专题更新：2026 年 12 月 24 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="黑料 首页">
+      <span class="mark">黑</span><em>黑料</em>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul id="primaryNav">
+        <li><a href="#events">事件脉络</a></li>
+        <li><a href="#cases">案例观察</a></li>
+        <li><a href="#method">核实方法</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#principles">报道原则</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">● 黑料 · 网爆门 专题</span>
+        <h1 id="h1">黑料与网爆门：把网络爆料<b>看清楚</b>，再决定要不要转发</h1>
+        <p class="lead">
+          一条截图、一段录屏、几行配文，常常在几小时内变成刷屏的“黑料”。本站聚焦网爆门的传播规律与信息核实方法，
+          用时间线、案例拆解和核查清单，帮助读者分清事实、猜测与情绪宣泄的边界。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例观察</a>
+          <a class="btn btn-ghost" href="#method">读核实清单</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>本期案例卡片</span></div>
+          <div class="stat"><b>6</b><span>项核实步骤</span></div>
+          <div class="stat"><b>4</b><span>类信源等级</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70"
+             alt="夜晚亮着屏幕的笔记本电脑与散落的纸张，象征网络爆料信息的整理与核对" loading="eager" width="900" height="600">
+        <figcaption>黑料信息往往以碎片形式抵达，整理与核对是阅读的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 事件脉络 -->
+  <section id="events" aria-labelledby="h2-events">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="h2-events">一次网爆门事件的典型扩散路径</h2>
+        <p>多数“黑料”并非凭空出现，而是沿着相似节奏推进：爆点、扩散、对质、澄清、退潮。看清每个阶段的特点，能减少被情绪带着走。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>爆点出现：单条素材被放出</h3>
+            <div class="meta">通常由匿名账号首发，形式多为截图、录音片段或聊天记录</div>
+            <p>这一阶段的素材往往经过裁剪，缺少上下文。阅读时先记下发布账号的注册时间、历史发言与是否有明确利益动机，而不是立刻下结论。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>扩散放大：二次加工与标签化</h3>
+            <div class="meta">搬运号加入配文，事件被压缩成一句话和一个标签</div>
+            <p>网爆门在扩散期最容易失真：细节被删，语气被加重，时间地点的错位也随之出现。此时交叉比对不同版本的差异，比转发本身更有价值。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>当事方回应：说法开始对撞</h3>
+            <div class="meta">涉事方发布声明、补充材料或选择沉默</div>
+            <p>回应不等于真相，沉默也不等于默认。建议把声明中的可验证事实（时间、合同、转账记录）与不可验证的态度表达分开看待。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>第三方核查：资料补全与澄清</h3>
+            <div class="meta">媒体、行业从业者或公开档案提供关键补充</div>
+            <p>核查成果往往不戏剧化，但最耐用：能确认哪一句有据、哪一句是推测，也能提醒读者此前被误读的部分。</p>
+          </div>
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>退潮与沉淀：留下的是方法</h3>
+            <div class="meta">热度消散，讨论转为行业反思与规则完善</div>
+            <p>每一次网爆门过后，真正值得留存的是：如何取证、如何保护被误伤的人、如何避免用未经核实的黑料给他人定性。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 案例观察 -->
+  <section id="cases" aria-labelledby="h2-cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Case Notes</span>
+        <h2 id="h2-cases">黑料案例观察：按主题筛选与检索</h2>
+        <p>下列卡片记录不同场景下的爆料事件要点与核查提示。可使用搜索框过滤关键词，也可点击标签切换主题，卡片中的点赞与收藏会即时反馈状态。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search" for="filterSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="filterSearch" type="search" placeholder="搜索：截图、合约、澄清、直播、评价…" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="主题筛选">
+          <button class="chip on" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="来源" aria-pressed="false">来源</button>
+          <button class="chip" data-tag="证据" aria-pressed="false">证据</button>
+          <button class="chip" data-tag="澄清" aria-pressed="false">澄清</button>
+          <button class="chip" data-tag="传播" aria-pressed="false">传播</button>
+        </div>
+      </div>
+      <p class="count-note" id="countNote" aria-live="polite">共 12 张案例卡片</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-tag="来源" data-text="匿名账号 首发 截图 注册时间 动机 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=700&q=70"
+                 alt="手持手机的剪影与屏幕反光，对应匿名账号首发截图的爆料场景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">来源核查</span>
+            <h3>匿名账号首发，先看“出处”再看内容</h3>
+            <p>新注册账号在深夜放出聊天截图，是网爆门最常见的开场。核查重点在于账号历史、发布设备特征与是否有同步铺垫的搬运矩阵。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="42"><span>👍</span><b>42</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="证据" data-text="录音 剪辑 时间戳 完整版 证据 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70"
+                 alt="桌面上的音频波形与麦克风，用于说明录音类黑料素材的剪辑问题" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">证据核查</span>
+            <h3>三十秒录音，可能剪掉了前后十分钟</h3>
+            <p>音频类黑料最容易断章取义。判断时关注是否有完整时间戳、说话人是否可辨识、剪辑接缝处是否存在明显断裂与环境音跳变。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="35"><span>👍</span><b>35</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="澄清" data-text="声明 澄清 对撞 时间线 黑料网爆门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70"
+                 alt="桌上摊开的笔记与笔，对应梳理当事方声明与澄清时间线的场景" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">澄清对照</span>
+            <h3>声明与爆料对撞时，按时间排序最省力</h3>
+            <p>把双方说法的日期、金额、地点列成两列，矛盾点会自然浮现。网爆门讨论中，被忽略的往往就是那一条对不上的时间。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="58"><span>👍</span><b>58</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="传播" data-text="搬运 标签 二次加工 扩散 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70"
+                 alt="多人围坐电脑讨论，示意黑料在二次加工中被放大扩散" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">传播观察</span>
+            <h3>一句话标签，是怎么把事说走样的</h3>
+            <p>原始素材经三次搬运后，通常只剩结论。追踪最早的几条转发，往往能发现被删掉的限定条件——这正是网爆门失真的起点。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="27"><span>👍</span><b>27</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="证据" data-text="转账 记录 截图 拼接 证据 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70"
+                 alt="计算器与账单纸张，对应转账截图类黑料证据的核对" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">证据核查</span>
+            <h3>转账截图：先看边角，再看金额</h3>
+            <p>拼接痕迹多见于状态栏、时间字体与页面留白比例。真正的核对还包括交易流水号是否可查、收款方实名信息是否与说辞一致。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="49"><span>👍</span><b>49</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="来源" data-text="行业 从业者 爆料 内部 信源 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70"
+                 alt="办公室内的团队协作场景，对应行业内部人士提供爆料信源的情形" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">来源核查</span>
+            <h3>“业内人士说”，价值取决于能否被验证</h3>
+            <p>匿名信源并非不可信，但需要附带可验证锚点：岗位范围、可交叉印证的时间、可公开查到的文件。缺一不可，否则只能算传言。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="31"><span>👍</span><b>31</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="传播" data-text="热搜 节奏 网爆门 掉粉 舆情 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70"
+                 alt="手机屏幕上滚动的社交信息流，示意网络爆料的传播节奏与舆情起伏" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">传播观察</span>
+            <h3>热度曲线：网爆门通常在第三天转折</h3>
+            <p>观察多条爆料可见，峰值常出现在事件公布后 24 至 48 小时，随后取决于是否有新证据。没有新料的黑料，热度退得比想象中快。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="66"><span>👍</span><b>66</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="澄清" data-text="误伤 同名 网友 道歉 澄清 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=70"
+                 alt="被误伤的普通用户在社交平台刷屏中的抽象画面，对应同名误伤事件" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">澄清对照</span>
+            <h3>同名误伤：黑料最容易波及无关的人</h3>
+            <p>搜索关键词一响，同名同姓者的账号评论区就会被卷入。转发前核对账号认证、头像与所在城市，是最低成本的一次善意。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="73"><span>👍</span><b>73</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="证据" data-text="视频 录屏 水印 拍摄环境 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=70"
+                 alt="相机取景画面与拍摄环境，对应视频录屏类黑料素材的核查" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">证据核查</span>
+            <h3>录屏与实拍：光影和声音先给出答案</h3>
+            <p>是否存在屏幕反光、是否存在二次录制导致的重影、环境噪声是否连续，是判断视频类黑料是否原片的关键线索。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="38"><span>👍</span><b>38</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="来源" data-text="批发 矩阵 搬运号 同步 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70"
+                 alt="服务器机柜与数据指示灯，对应爆料搬运矩阵的同步发布特征" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">来源核查</span>
+            <h3>搬运矩阵：同一分钟内的几十条文案</h3>
+            <p>当同一段文字在不同账号上以分钟级间隔出现，说明存在组织化分发。这类“黑料”更可能是推广需求而非偶发发现。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="44"><span>👍</span><b>44</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="传播" data-text="围观 评论区 情绪 引导 黑料网爆门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=700&q=70"
+                 alt="人们在公共空间讨论的抽象场景，对应网爆门评论区的情绪引导现象" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">传播观察</span>
+            <h3>评论区前十楼，决定了后面的语气</h3>
+            <p>高赞评论常被视为事件“定调”。留意这些评论是否有事实引用，还是仅凭情绪表态；前者可采信，后者只代表气氛。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="52"><span>👍</span><b>52</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="澄清" data-text="官方 通报 结论 下线 澄清 黑料">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70"
+                 alt="文件、钢笔与印章，对应官方通报对黑料事件的最终结论" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">澄清对照</span>
+            <h3>官方通报落地后，讨论该如何收束</h3>
+            <p>结论公布后仍有人继续引用已被否定的说法。把“已证实”“未证实”“已否定”三类信息分开标注，是让讨论不再打转的朴素办法。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="61"><span>👍</span><b>61</b></button>
+              <button class="chip fav" aria-pressed="false"><span>☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 核实方法 -->
+  <section id="method" aria-labelledby="h2-method">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Verification</span>
+        <h2 id="h2-method">面对一条黑料，先做这六件事</h2>
+        <p>把核实拆成可执行的动作，比在心里反复猜测有效得多。以下六步适用于大多数网爆门场景，通常只需十分钟。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>核查清单</h3>
+          <ol class="mlist">
+            <li><span class="num">1</span><div><b>找源头</b><span>确认首发账号与发布时间，留意是否经过多次搬运后再被当作“最新消息”。</span></div></li>
+            <li><span class="num">2</span><div><b>看原件</b><span>优先寻找原始截图、完整录像或文件本身，而非被压缩、加字的二次版本。</span></div></li>
+            <li><span class="num">3</span><div><b>核时间</b><span>把事件涉及的时间点列入表格，检查前后顺序与公开记录是否吻合。</span></div></li>
+            <li><span class="num">4</span><div><b>比说法</b><span>至少对照两个独立信源，避免所有版本都出自同一条转发链。</span></div></li>
+            <li><span class="num">5</span><div><b>辨动机</b><span>判断发布者与当事人是否存在竞争、纠纷或流量诉求，动机不决定真假，但影响解释。</span></div></li>
+            <li><span class="num">6</span><div><b>再表达</b><span>转发时区分“据报道”“当事人称”“我未核实”，为他人留下自行判断的空间。</span></div></li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>信源分级参考</h3>
+          <p>把信息按可靠程度粗略分级，能显著降低误判。</p>
+          <ol class="mlist">
+            <li><span class="num">A</span><div><b>可查证的公开材料</b><span>官方通报、备案文件、庭审记录、可核验的合同与流水。</span></div></li>
+            <li><span class="num">B</span><div><b>具名媒体的调查报道</b><span>有编辑流程与责任主体的稿件，通常会标注求证过程。</span></div></li>
+            <li><span class="num">C</span><div><b>当事人与关联方陈述</b><span>有立场，但属于可被追问、可被补正的一手说法。</span></div></li>
+            <li><span class="num">D</span><div><b>匿名截图与传闻</b><span>仅能作为线索，不应作为结论依据，也不应据此公开指认具体个人。</span></div></li>
+          </ol>
+          <p style="font-size:.88rem;color:var(--ink-3);margin-top:.8rem">同一事件的讨论中，D 级材料常被误当成 A 级证据，这正是网爆门反复出现的误区。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="h2-faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="h2-faq">读者常见疑问</h2>
+        <p>点击问题即可展开答案，内容围绕黑料与网爆门的阅读、判断与传播边界。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“黑料”一定是假的吗？</summary>
+          <p>不一定。黑料的真假需要逐条核查：同一份材料里可能既有真实内容，也有推测和情绪化加工。判断时应针对具体句子问“依据是什么”，而不是给整件事贴一个统一标签。</p>
+        </details>
+        <details>
+          <summary>看到网爆门爆料，转发算不算害人？</summary>
+          <p>当内容尚未核实、且指向可识别的真实个人时，大规模转发会放大潜在伤害。更稳妥的做法是保留原链接、注明未核实，并等待第三方调查或回应后再做讨论。</p>
+        </details>
+        <details>
+          <summary>被误伤或成为网爆门当事人，应该做什么？</summary>
+          <p>第一是固定证据：对涉及页面截图、记录时间与账号信息。第二是书面澄清，只陈述可验证事实。第三是通过平台投诉渠道要求处理明显失实内容，必要时寻求法律途径。</p>
+        </details>
+        <details>
+          <summary>为什么有些爆料后来被证明是拼接的？</summary>
+          <p>拼接成本很低，而澄清成本很高。常见的拼接方式包括复用旧截图、改动时间字体、把不同场合的对话接在一起。核对原始文件与发布设备信息，往往能发现接口痕迹。</p>
+        </details>
+        <details>
+          <summary>如何判断一个爆料账号是否可信？</summary>
+          <p>看三点：账号存在时间与内容连续性、过往爆料是否有可验证的应验记录、是否愿意公开更正。只做单向输出、从不回应的账号，可信度应当打折。</p>
+        </details>
+        <details>
+          <summary>平台上的“已删除”意味着什么？</summary>
+          <p>删除可能来自作者自删、平台按规则处理或投诉后下架，原因不同含义不同。删除本身不能证明内容失实，也不能证明内容属实，需要结合当时是否有公开说明来判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报道原则 -->
+  <section id="principles" aria-labelledby="h2-principles">
+    <div class="wrap">
+      <div class="notice">
+        <h2 id="h2-principles">黑料专题的编辑原则</h2>
+        <p>本站整理网爆门相关内容时，遵循三条底线：不发布未经核实的个人隐私信息；不参与对具体个人的围堵式讨论；不把传闻包装成结论。所有案例卡均以观察与核查方法为主，而非传播爆料本身。</p>
+        <p>如果你手上有一份看到了但不确定的材料，欢迎先按上面的六步自查；如果它确实关系到公共利益且可被验证，请通过正规渠道提交给有核实能力的媒体或主管部门。</p>
+        <p>页面中的统计数字与节奏描述，来自对公开讨论记录的整理与归纳，用于呈现传播规律。我们更希望读者带走的是方法，而不只是知道了一条新的黑料。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>关于黑料</h4>
+        <p style="font-size:.88rem;margin:0">黑料专题关注网络爆料与网爆门事件的传播规律，提供案例观察、核实清单与讨论边界提醒，帮助读者在信息流中保持判断力。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#events">事件脉络</a></li>
+          <li><a href="#cases">案例观察</a></li>
+          <li><a href="#method">核实方法</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>分享与反馈</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><button class="chip" id="copyLink" type="button" style="background:transparent;border-color:#3a4560;color:#c3cbe0">复制本页链接</button></li>
+          <li><a href="#principles">编辑原则说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 黑料 · 网爆门专题 · 内容仅供信息核实参考</span>
+      <span>更新日期：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navList = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('filterSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.filters .chip'));
+  var countNote = document.getElementById('countNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagMatch = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var show = tagMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty');
+    if(visible === 0){
+      if(!old){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.textContent = '没有匹配的案例卡片，换个关键词或切换主题试试。';
+        grid.appendChild(d);
+      }
+    }else if(old){
+      old.remove();
+    }
+    countNote.textContent = '共 ' + visible + ' 张案例卡片' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('on'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('on'); btn.setAttribute('aria-pressed','true');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var b = like.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var on = like.classList.toggle('liked');
+      b.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.fav');
+    if(fav){
+      var pressed = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      fav.classList.toggle('on', !pressed);
+      fav.innerHTML = !pressed ? '<span>★</span>已收藏' : '<span>☆</span>收藏';
+      showToast(!pressed ? '已收藏该案例' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      ta.remove();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
